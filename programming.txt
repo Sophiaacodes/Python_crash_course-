@@ -1,0 +1,7 @@
+I am writing a message	This message will appear next to the previous
+This message will appear under the preious
+	 this message will appear with tabs
+This message will be appended
+	 WHICH MEANS THAT IT WONT BE WRITTEN OVER THE PREVIOUS
+This message will be appended
+	 WHICH MEANS THAT IT WONT BE WRITTEN OVER THE PREVIOUS
